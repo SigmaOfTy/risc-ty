@@ -12,6 +12,7 @@ target/
 obj_dir/
 logs/
 synth/
+Vopts/
 
 sims/tests/elf
 sims/tests/bin
